@@ -37,7 +37,6 @@ export const site = {
   "features": [
     {
       "slug": "audiobooks",
-      "nav": "Audiobooks",
       "title": "Audiobooks in Studio",
       "body": "Keep the manuscript, cast, takes, and export in the same project.",
       "details": [
@@ -57,7 +56,6 @@ export const site = {
     },
     {
       "slug": "voices",
-      "nav": "Voices",
       "title": "Cast the way you want",
       "body": "Build a reusable voice library for narrators and characters.",
       "details": [
@@ -77,7 +75,6 @@ export const site = {
     },
     {
       "slug": "dialogue",
-      "nav": "Game dialogue",
       "title": "Dialogue for games",
       "body": "Import a dialogue spreadsheet, cast the characters, and work through the Lines view.",
       "details": [
@@ -89,7 +86,6 @@ export const site = {
     },
     {
       "slug": "podcasts",
-      "nav": "Podcasts",
       "title": "Voice a podcast script",
       "body": "Bring in a script with speakers, choose a voice for each host or guest, and render the episode’s segments in Studio.",
       "details": [
@@ -101,7 +97,6 @@ export const site = {
     },
     {
       "slug": "dictation",
-      "nav": "Dictation",
       "title": "Record and transcribe",
       "body": "Record from the microphone in Captures and review the transcript alongside the original audio.",
       "details": [
@@ -113,7 +108,6 @@ export const site = {
     },
     {
       "slug": "engines",
-      "nav": "Speech engines",
       "title": "Choose where speech runs",
       "body": "Run speech and transcription models through the local runtime or connect a supported speech provider.",
       "details": [
