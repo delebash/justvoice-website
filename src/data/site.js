@@ -12,9 +12,9 @@ export const site = {
     "image": "studio-cast.webp",
     "label": "JustVoice Studio · Cast",
     "caption": "The Ninth Facet sample audiobook",
-    "alt": "The Cast tab for The Ninth Facet, listing the speakers in the sample audiobook.",
-    "width": 1400,
-    "height": 880
+    "alt": "Studio Cast for The Ninth Facet with speakers and assigned personas.",
+    "width": 1360,
+    "height": 835
   },
   "workflowTitle": "From manuscript to mastered audio.",
   "workflowIntro": "Start with a JustWrite book, EPUB, DOCX, Markdown, or plain text. Work through Studio by hand or let Make the audiobook take the first pass.",
@@ -30,92 +30,6 @@ export const site = {
     {
       "title": "Render and export",
       "body": "Review takes, rerender individual lines, and export an M4B or chapter WAVs with your mastering settings."
-    }
-  ],
-  "featuresTitle": "The tools behind the voice.",
-  "featuresIntro": "Produce an audiobook, build a cast for a game, voice a podcast, or turn a recording into text.",
-  "features": [
-    {
-      "slug": "audiobooks",
-      "title": "Audiobooks in Studio",
-      "body": "Keep the manuscript, cast, takes, and export in the same project.",
-      "details": [
-        "Import prose and review speaker attribution.",
-        "Pause the automated run to hear the cast before rendering.",
-        "Review individual takes and export M4B or chapter WAVs with mastering and an ACX check."
-      ],
-      "guide": "studio",
-      "link": "Read the Studio guide",
-      "image": {
-        "file": "studio-overview.webp",
-        "alt": "The Studio overview with audiobook production steps and the Make the audiobook panel.",
-        "caption": "Studio · Audiobook workflow",
-        "width": 1400,
-        "height": 880
-      }
-    },
-    {
-      "slug": "voices",
-      "title": "Cast the way you want",
-      "body": "Build a reusable voice library for narrators and characters.",
-      "details": [
-        "Audition built-in voices with the same test line.",
-        "Clone a voice from a reference or design one with a supported model.",
-        "Save a persona’s voice and settings, and use lexicons for recurring names and pronunciations."
-      ],
-      "guide": "personas",
-      "link": "Read the personas guide",
-      "image": {
-        "file": "voices.webp",
-        "alt": "The voice library with filters, a test line, and built-in voices.",
-        "caption": "Voices · Audition and compare",
-        "width": 1400,
-        "height": 880
-      }
-    },
-    {
-      "slug": "dialogue",
-      "title": "Dialogue for games",
-      "body": "Import a dialogue spreadsheet, cast the characters, and work through the Lines view.",
-      "details": [
-        "Keep your line IDs through import and export.",
-        "Review takes and export per-line WAVs with a JSON sidecar."
-      ],
-      "guide": "lines",
-      "link": "Read the game dialogue guide"
-    },
-    {
-      "slug": "podcasts",
-      "title": "Voice a podcast script",
-      "body": "Bring in a script with speakers, choose a voice for each host or guest, and render the episode’s segments in Studio.",
-      "details": [
-        "Import a labelled Markdown or text script.",
-        "Add delivery direction where the selected speech model supports it."
-      ],
-      "guide": "use-cases",
-      "link": "Read the podcast workflow"
-    },
-    {
-      "slug": "dictation",
-      "title": "Record and transcribe",
-      "body": "Record from the microphone in Captures and review the transcript alongside the original audio.",
-      "details": [
-        "Choose a local recognition model.",
-        "Use optional text cleanup and find the result in Captures."
-      ],
-      "guide": "dictation",
-      "link": "Read the dictation guide"
-    },
-    {
-      "slug": "engines",
-      "title": "Choose where speech runs",
-      "body": "Run speech and transcription models through the local runtime or connect a supported speech provider.",
-      "details": [
-        "Install speech models from AI Settings and check each model’s licence there.",
-        "Use the desktop app or run the same studio in a browser through the headless server."
-      ],
-      "guide": "engines",
-      "link": "Read the speech engines guide"
     }
   ],
   "downloadNote": "JustVoice is free and open source. Install the app for your computer, then choose your speech runtime and first model in AI Settings.",
